@@ -3,15 +3,30 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Naveerdhar Karri — EEE Student Portfolio</title>
-<meta name="description" content="Portfolio of Naveerdhar Karri, B.Tech EEE student (pursuing) at Pragati University: DWPT for EVs, Arduino smart car, C and Python practice, AutoCAD and engineering training.">
+<title>Naveerdhar Karri — EEE Student | DWPT for EVs, EV Technology, Power Systems, AutoCAD</title>
+<meta name="description" content="Portfolio of Naveerdhar Karri, B.Tech EEE student (pursuing) at Pragati University, Kakinada: Dynamic Wireless Power Transfer (DWPT) for EVs (1st Prize, EXVIT 2K26), voice-controlled Arduino smart car, C and Python practice, AutoCAD, substation and EV training.">
+<meta name="author" content="Naveerdhar Karri">
+<meta property="og:title" content="Naveerdhar Karri — EEE Student Portfolio">
+<meta property="og:description" content="DWPT for EVs (1st Prize, EXVIT 2K26) · EV Technology · Power Systems · AutoCAD. B.Tech EEE student (pursuing), Pragati University.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://naveerdhar.github.io/">
+<meta property="og:image" content="https://naveerdhar.github.io/assets/profile-photo.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <nav>
-    <div class="brand">Naveerdhar <span>Karri</span></div>
-    <ul>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="Naveerdhar Karri — home">
+      <span class="brand-mark" aria-hidden="true">NK</span>
+      <span class="brand-name">Naveerdhar <span>Karri</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#education">Education</a></li>
@@ -19,107 +34,288 @@
       <li><a href="#projects">Projects</a></li>
       <li><a href="#training">Training</a></li>
       <li><a href="#achievements">Achievements</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a class="nav-cta" href="#contact">Contact</a></li>
     </ul>
   </nav>
 </header>
-<main>
+
+<main id="main">
+  <!-- HERO -->
   <section class="hero" id="home">
-    <p class="eyebrow">Electrical &amp; Electronics Engineering</p>
-    <h1>Hi, I'm Naveerdhar Karri —<br>building towards <span class="accent">EV &amp; power engineering</span>.</h1>
-    <p class="lead">B.Tech EEE student (pursuing) at Pragati University, Kakinada. I work on electric-vehicle technology, power systems, engineering design and programming fundamentals — with project, substation-training and EV-service exposure to back it up.</p>
-    <a class="btn" href="#projects">View projects</a>
-    <a class="btn ghost" href="https://www.linkedin.com/in/naveerdhar-karri/">LinkedIn</a>
-  </section>
-
-  <section id="about">
-    <h2>About Me</h2>
-    <p class="lead">I completed my Diploma in EEE at Andhra Polytechnic, Kakinada (88.6%), and I am now pursuing my B.Tech in EEE at Pragati University (2025–2028). My interests sit where core electrical engineering meets software: EV charging systems, embedded control with Arduino, AutoCAD design, and C/Python programming. Currently I am strengthening programming fundamentals and documenting my engineering projects on GitHub.</p>
-  </section>
-
-  <section id="education">
-    <h2>Education</h2>
-    <table>
-      <tr><th>Qualification</th><th>Institution</th><th>Period</th><th>Status / Result</th></tr>
-      <tr><td>B.Tech — Electrical &amp; Electronics Engineering</td><td>Pragati University</td><td>2025–2028</td><td>Pursuing; expected graduation 2028</td></tr>
-      <tr><td>Diploma — Electrical &amp; Electronics Engineering</td><td>Andhra Polytechnic, Kakinada</td><td>2022–2025</td><td>88.6%</td></tr>
-      <tr><td>SSC</td><td>—</td><td>Completed 2022</td><td>85%</td></tr>
-    </table>
-  </section>
-
-  <section id="skills">
-    <h2>Technical Skills</h2>
-    <div class="grid">
-      <div class="card"><h3>Programming</h3><p><span class="tag">C — Basic</span><span class="tag">Python — Basic</span></p><p>Fundamentals: conditions, loops, functions, arrays, strings, searching and sorting.</p></div>
-      <div class="card"><h3>Engineering Tools</h3><p><span class="tag">AutoCAD — Working knowledge</span><span class="tag">Arduino</span></p><p>2D drafting and single-line diagrams; embedded project work with sensors and motor drivers.</p></div>
-      <div class="card"><h3>Productivity &amp; Design</h3><p><span class="tag">MS Word</span><span class="tag">MS PowerPoint</span><span class="tag">MS Excel</span><span class="tag">Canva</span></p><p>Documentation, presentations, spreadsheets and visual design.</p></div>
-      <div class="card"><h3>Core Interests</h3><p><span class="tag">EV Technology</span><span class="tag">Power Systems</span><span class="tag">Substations</span></p><p>Wireless EV charging, distribution systems and electrical machines.</p></div>
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Electrical &amp; Electronics Engineering · Kakinada, India</p>
+        <h1>Naveerdhar Karri</h1>
+        <p class="hero-headline">Electrical &amp; Electronics Engineering Student | Dynamic Wireless Power Transfer (DWPT) for EVs | EV Technology | Power Systems | AutoCAD</p>
+        <p class="lead">B.Tech EEE student (pursuing) at Pragati University, building towards EV and power engineering — with a prize-winning wireless-charging project, substation training and hands-on EV service exposure to back it up.</p>
+        <p class="badge-chip">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg>
+          1st Prize — Innovation Space, EXVIT 2K26
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-ghost" href="https://github.com/Naveerdhar" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+            GitHub
+          </a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/naveerdhar-karri/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+      <div class="hero-photo reveal">
+        <img src="assets/profile-photo.jpg" alt="Professional portrait of Naveerdhar Karri" width="800" height="800" fetchpriority="high">
+        <div class="photo-card">
+          <strong>B.Tech EEE (Pursuing)</strong>
+          <span>Pragati University · Expected 2028</span>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <dl class="stats reveal" aria-label="Portfolio highlights">
+        <div><dt>2</dt><dd>Engineering projects documented</dd></div>
+        <div><dt>48</dt><dd>C &amp; Python programs, tested</dd></div>
+        <div><dt>8</dt><dd>Public GitHub repositories</dd></div>
+        <div><dt>1st</dt><dd>Prize — EXVIT 2K26 Innovation Space</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section id="projects">
-    <h2>Engineering Projects</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>Dynamic Wireless Power Transfer (DWPT) for Electric Vehicles</h3>
-        <p class="award">1st Prize — Innovation Space, EXVIT 2K26 / STRIDES 2K26 (Jan 2026)</p>
-        <p>Wireless charging of EVs while moving: road-embedded transmitter coils, vehicle receiver coil, resonant coupling and power-conversion chain. Concept, architecture and documentation.</p>
-        <p><a href="https://github.com/Naveerdhar/dynamic-wireless-power-transfer-ev">View repository →</a></p>
-      </div>
-      <div class="card">
-        <h3>Voice-Controlled Smart Car Using Bluetooth and Arduino</h3>
-        <p>Diploma project (2025): smartphone voice commands over Bluetooth (HC-05) drive DC motors through an L298 driver under Arduino control.</p>
-        <p><a href="https://github.com/Naveerdhar/voice-controlled-smart-car-arduino">View repository →</a></p>
-      </div>
-      <div class="card">
-        <h3>C Programming Practice</h3>
-        <p>Beginner programs organised by topic — basics, loops, functions, arrays, strings, binary/linear search and sorting.</p>
-        <p><a href="https://github.com/Naveerdhar/c-programming-practice">View repository →</a></p>
-      </div>
-      <div class="card">
-        <h3>Python Programming Practice</h3>
-        <p>Beginner programs and mini-projects: calculator, unit converter, grade calculator and a to-do CLI.</p>
-        <p><a href="https://github.com/Naveerdhar/python-programming-practice">View repository →</a></p>
-      </div>
-      <div class="card">
-        <h3>AutoCAD Engineering Designs</h3>
-        <p>Growing drawing-practice portfolio: single-line diagrams, electrical layouts and drafting practice.</p>
-        <p><a href="https://github.com/Naveerdhar/autocad-engineering-designs">View repository →</a></p>
-      </div>
-      <div class="card">
-        <h3>Engineering Training &amp; Exposure</h3>
-        <p>AP EPDCL substation training and Ampere EV technician training — learning outcomes and practical observations.</p>
-        <p><a href="https://github.com/Naveerdhar/engineering-training-exposure">View repository →</a></p>
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section-eyebrow reveal">About</p>
+      <h2 class="reveal">Core electrical engineering, meeting software</h2>
+      <div class="about-grid">
+        <p class="lead reveal">I completed my Diploma in EEE at Andhra Polytechnic, Kakinada (88.6%), and I am now pursuing my B.Tech in EEE at Pragati University (2025–2028). My interests sit where core electrical engineering meets software: EV charging systems, embedded control with Arduino, AutoCAD design, and C/Python programming.</p>
+        <p class="lead reveal">Currently I am strengthening programming fundamentals, documenting my engineering projects on GitHub, and preparing for internships and entry-level roles in electrical engineering, EV technology and related technical fields.</p>
       </div>
     </div>
   </section>
 
-  <section id="training">
-    <h2>Practical Training</h2>
-    <div class="grid">
-      <div class="card"><h3>AP EPDCL — Substation Industrial Training</h3><p>20 May 2024 – 19 Nov 2024 (6 months). Practical exposure to substation equipment, protection and distribution operations.</p></div>
-      <div class="card"><h3>Ampere EV — EV Technician Training</h3><p>June 2026 (1 month), Aishwarya Varahi Motors, Kakinada. EV inspection/service exposure including hands-on work on vehicles.</p></div>
+  <!-- EDUCATION -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <p class="section-eyebrow reveal">Education</p>
+      <h2 class="reveal">Academic journey</h2>
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <p class="timeline-date">2025 – 2028 · Pursuing</p>
+          <h3>B.Tech — Electrical &amp; Electronics Engineering</h3>
+          <p class="timeline-place">Pragati University</p>
+          <p>Currently pursuing; expected graduation 2028. Focus areas: EV technology, power systems, engineering design.</p>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <p class="timeline-date">2022 – 2025 · 88.6%</p>
+          <h3>Diploma — Electrical &amp; Electronics Engineering</h3>
+          <p class="timeline-place">Andhra Polytechnic, Kakinada</p>
+          <p>Completed with 88.6%. Diploma project: Voice-Controlled Smart Car Using Bluetooth and Arduino.</p>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <p class="timeline-date">Completed 2022 · 85%</p>
+          <h3>SSC</h3>
+          <p>Completed with 85%.</p>
+        </li>
+      </ol>
     </div>
-    <p class="lead" style="margin-top:14px">These were training / practical-exposure activities, not paid employment.</p>
   </section>
 
-  <section id="achievements">
-    <h2>Achievements</h2>
-    <ul class="tight">
-      <li><strong>1st Prize, Innovation Space</strong> — EXVIT 2K26, STRIDES 2K26 National Level Technical Symposium, Dept. of EEE (9 Jan 2026), for the DWPT project.</li>
-      <li><strong>NPTEL Elite</strong> — Electronic Systems Design: Hands-On Circuits and PCB Design with CAD Software, IIT Madras (75%, Jul–Oct 2026).</li>
-      <li><strong>Python (Basic)</strong> — HackerRank (30 Oct 2026).</li>
-      <li><strong>Student Member</strong> — The Institution of Engineers (India), Students' Chapter (valid to 2028).</li>
-    </ul>
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <p class="section-eyebrow reveal">Technical Skills</p>
+      <h2 class="reveal">Skills, stated honestly</h2>
+      <div class="grid grid-4">
+        <article class="card skill-card reveal">
+          <h3>Programming</h3>
+          <p class="chips"><span class="chip">C <em>Basic</em></span><span class="chip">Python <em>Basic</em></span></p>
+          <p>Fundamentals: conditions, loops, functions, arrays, strings, searching and sorting. 48 practice programs, all tested.</p>
+        </article>
+        <article class="card skill-card reveal">
+          <h3>Engineering Tools</h3>
+          <p class="chips"><span class="chip">AutoCAD <em>Working knowledge</em></span><span class="chip">Arduino <em>Project experience</em></span></p>
+          <p>2D drafting and single-line diagrams; embedded project work with sensors and motor drivers.</p>
+        </article>
+        <article class="card skill-card reveal">
+          <h3>Productivity &amp; Design</h3>
+          <p class="chips"><span class="chip">MS Word</span><span class="chip">MS PowerPoint</span><span class="chip">MS Excel</span><span class="chip">Canva</span></p>
+          <p>Documentation, presentations, spreadsheets and visual design.</p>
+        </article>
+        <article class="card skill-card reveal">
+          <h3>Core Interests</h3>
+          <p class="chips"><span class="chip">EV Technology</span><span class="chip">Power Systems</span><span class="chip">Substations</span></p>
+          <p>Wireless EV charging, distribution systems and electrical machines.</p>
+        </article>
+      </div>
+    </div>
   </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p class="lead">Kakinada, Andhra Pradesh, India. Open to internships and entry-level opportunities in electrical engineering, EV technology and related technical roles.</p>
-    <a class="btn" href="https://www.linkedin.com/in/naveerdhar-karri/">Connect on LinkedIn</a>
+  <!-- PROJECTS -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <p class="section-eyebrow reveal">Engineering Projects</p>
+      <h2 class="reveal">Featured work</h2>
+      <div class="grid grid-3">
+        <article class="card project-card reveal">
+          <img class="project-img" src="assets/dwpt-model.jpg" alt="Scale model of dynamic wireless EV charging: charging lane with segmented coils and model electric vehicle" width="1200" height="981" loading="lazy">
+          <div class="project-body">
+            <p class="award">1st Prize — Innovation Space, EXVIT 2K26 / STRIDES 2K26 (Jan 2026)</p>
+            <h3>Dynamic Wireless Power Transfer (DWPT) for Electric Vehicles</h3>
+            <p>Wireless charging of EVs while moving: road-embedded transmitter coils, vehicle receiver coil, resonant coupling and power-conversion chain. Concept, architecture and documentation.</p>
+            <p class="chips"><span class="chip">EV Charging</span><span class="chip">Power Electronics</span><span class="chip">Arduino</span></p>
+            <a class="card-link" href="https://github.com/Naveerdhar/dynamic-wireless-power-transfer-ev" target="_blank" rel="noopener">View repository <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="card project-card reveal">
+          <img class="project-img" src="assets/smart-car-circuit.jpg" alt="Circuit diagram of the voice-controlled smart car: Arduino, HC-05 Bluetooth module and L298 motor driver" width="1200" height="1200" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta">Diploma project · 2025</p>
+            <h3>Voice-Controlled Smart Car Using Bluetooth and Arduino</h3>
+            <p>Smartphone voice commands over Bluetooth (HC-05) drive DC motors through an L298 driver under Arduino control. Original report sketch included.</p>
+            <p class="chips"><span class="chip">Arduino</span><span class="chip">HC-05</span><span class="chip">L298</span></p>
+            <a class="card-link" href="https://github.com/Naveerdhar/voice-controlled-smart-car-arduino" target="_blank" rel="noopener">View repository <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="card project-card reveal">
+          <div class="project-banner banner-c" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>
+          </div>
+          <div class="project-body">
+            <p class="project-meta">24 programs · CI tested</p>
+            <h3>C Programming Practice</h3>
+            <p>Beginner programs organised by topic — basics, loops, functions, arrays, strings, binary/linear search and sorting. Every program compiled and run-tested.</p>
+            <p class="chips"><span class="chip">C</span><span class="chip">Beginner</span><span class="chip">Algorithms</span></p>
+            <a class="card-link" href="https://github.com/Naveerdhar/c-programming-practice" target="_blank" rel="noopener">View repository <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="card project-card reveal">
+          <div class="project-banner banner-py" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M12 15h5"/></svg>
+          </div>
+          <div class="project-body">
+            <p class="project-meta">24 programs · CI tested</p>
+            <h3>Python Programming Practice</h3>
+            <p>Beginner programs and mini-projects: calculator, unit converter, grade calculator and a to-do CLI. Every program run-tested.</p>
+            <p class="chips"><span class="chip">Python</span><span class="chip">Beginner</span><span class="chip">Mini-projects</span></p>
+            <a class="card-link" href="https://github.com/Naveerdhar/python-programming-practice" target="_blank" rel="noopener">View repository <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="card project-card reveal">
+          <div class="project-banner banner-cad" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20 20 4M4 20h16M4 20V4"/><circle cx="15" cy="9" r="3"/></svg>
+          </div>
+          <div class="project-body">
+            <p class="project-meta">Growing collection</p>
+            <h3>AutoCAD Engineering Designs</h3>
+            <p>Drawing-practice portfolio: single-line diagrams, electrical layouts and drafting practice, organised by category.</p>
+            <p class="chips"><span class="chip">AutoCAD</span><span class="chip">Single-Line Diagrams</span></p>
+            <a class="card-link" href="https://github.com/Naveerdhar/autocad-engineering-designs" target="_blank" rel="noopener">View repository <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="card project-card reveal">
+          <div class="project-banner banner-train" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2Z"/></svg>
+          </div>
+          <div class="project-body">
+            <p class="project-meta">Practical exposure</p>
+            <h3>Engineering Training &amp; Exposure</h3>
+            <p>AP EPDCL substation training and Ampere EV technician training — learning outcomes and practical observations, documented.</p>
+            <p class="chips"><span class="chip">Substations</span><span class="chip">EV Service</span></p>
+            <a class="card-link" href="https://github.com/Naveerdhar/engineering-training-exposure" target="_blank" rel="noopener">View repository <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING -->
+  <section class="section" id="training">
+    <div class="container">
+      <p class="section-eyebrow reveal">Practical Training</p>
+      <h2 class="reveal">Hands-on exposure</h2>
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <p class="timeline-date">June 2026 · 1 month</p>
+          <h3>Ampere Electric Vehicle — EV Technician Training</h3>
+          <p class="timeline-place">Aishwarya Varahi Motors, Kakinada (Greaves Electric Mobility)</p>
+          <p>EV inspection and service exposure, including hands-on work on vehicles.</p>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <p class="timeline-date">20 May 2024 – 19 Nov 2024 · 6 months</p>
+          <h3>AP EPDCL — Substation Industrial Training</h3>
+          <p class="timeline-place">Kakinada</p>
+          <p>Practical exposure to substation equipment, protection and distribution operations.</p>
+        </li>
+      </ol>
+      <p class="note reveal">These were training / practical-exposure activities, not paid employment.</p>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <p class="section-eyebrow reveal">Achievements</p>
+      <h2 class="reveal">Recognition &amp; certifications</h2>
+      <div class="grid grid-4">
+        <article class="card award-card reveal">
+          <svg class="award-icon" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg>
+          <h3>1st Prize — Innovation Space</h3>
+          <p>EXVIT 2K26, STRIDES 2K26 National Level Technical Symposium, Dept. of EEE (9 Jan 2026), for the DWPT project.</p>
+        </article>
+        <article class="card award-card reveal">
+          <svg class="award-icon" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5ZM6 10.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5M22 8v6"/></svg>
+          <h3>NPTEL Elite</h3>
+          <p>Electronic Systems Design: Hands-On Circuits and PCB Design with CAD Software, IIT Madras — 75% (Jul–Oct 2026).</p>
+        </article>
+        <article class="card award-card reveal">
+          <svg class="award-icon" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>
+          <h3>Python (Basic)</h3>
+          <p>HackerRank skill certification (30 Oct 2026).</p>
+        </article>
+        <article class="card award-card reveal">
+          <svg class="award-icon" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M15.5 3.1a4 4 0 0 1 0 7.8"/></svg>
+          <h3>IEI Student Member</h3>
+          <p>The Institution of Engineers (India), Students' Chapter — valid to 2028.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container contact-inner reveal">
+      <p class="section-eyebrow">Contact</p>
+      <h2>Open to internships &amp; entry-level opportunities</h2>
+      <p class="lead">Based in Kakinada, Andhra Pradesh, India. Interested in electrical engineering, EV technology and related technical roles. The fastest way to reach me is LinkedIn.</p>
+      <div class="hero-actions contact-actions">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/naveerdhar-karri/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/Naveerdhar" target="_blank" rel="noopener">View GitHub Profile</a>
+      </div>
+    </div>
   </section>
 </main>
-<footer>© <span id="year"></span> Naveerdhar Karri · B.Tech EEE (pursuing), Pragati University</footer>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year">2026</span> Naveerdhar Karri · B.Tech EEE (pursuing), Pragati University</p>
+    <nav aria-label="Footer links">
+      <a href="https://github.com/Naveerdhar" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/naveerdhar-karri/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#projects">Projects</a>
+      <a href="#home">Back to top</a>
+    </nav>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
 <script src="script.js"></script>
 </body>
 </html>

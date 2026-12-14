@@ -1,17 +1,16 @@
 # Portfolio Website — Naveerdhar Karri
 
-Static personal portfolio site (HTML + CSS + JavaScript, no external dependencies), ready for GitHub Pages.
+Static personal portfolio site (HTML + CSS + JavaScript, no external dependencies or CDN), published with GitHub Pages at [naveerdhar.github.io](https://naveerdhar.github.io).
 
 - **Sections:** Home, About, Education, Skills, Projects, Training, Achievements, Contact.
-- **Theme:** dark navy with cyan accents; responsive, mobile-friendly.
+- **Design (v2):** dark navy/cyan theme matching LinkedIn/GitHub branding; sticky blurred nav with active-section highlight and mobile menu; hero with profile photo, achievement badge and honest stats strip; project cards with real project images; education/training timelines; skill chips with honest level labels; achievement cards; scroll-reveal animations (respecting `prefers-reduced-motion`); back-to-top button.
+- **Accessibility:** skip link, focus states, alt text, semantic landmarks, responsive layout.
+- **Assets:** `assets/profile-photo.jpg`, `assets/dwpt-model.jpg`, `assets/smart-car-circuit.jpg`, `assets/favicon.svg` (NK monogram).
 - **Open locally:** just open `index.html` in a browser — it works as a file.
-- **Publish:** push this folder's contents to a repository (e.g. `<username>.github.io` for a user site, or enable Pages on a `portfolio-website` repo) and enable GitHub Pages.
-
-> Note: project-card links currently point to relative placeholder paths (`../<repo-name>`). After the project repositories are published, replace them with the real GitHub URLs (see publish plan).
 
 ## Author
 
-Naveerdhar Karri — [LinkedIn](https://www.linkedin.com/in/naveerdhar-karri/)
+Naveerdhar Karri — [GitHub](https://github.com/Naveerdhar) · [LinkedIn](https://www.linkedin.com/in/naveerdhar-karri/)
 
 ## License
 
