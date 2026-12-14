@@ -1,0 +1,34 @@
+:root{--bg:#07182e;--bg2:#0b2a4a;--card:#0d3054;--text:#e8f1f8;--muted:#a9bfd3;--cyan:#22d3ee;--blue:#3b82f6;--gold:#facc15;--border:#1d4a73}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Arial,Helvetica,sans-serif;background:linear-gradient(160deg,var(--bg),var(--bg2));color:var(--text);line-height:1.6}
+header{position:sticky;top:0;background:rgba(7,24,46,.94);border-bottom:1px solid var(--border);z-index:10}
+nav{max-width:1080px;margin:auto;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:space-between;padding:14px 20px}
+nav .brand{font-weight:700;font-size:1.05rem}
+nav .brand span{color:var(--cyan)}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px}
+nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--cyan)}
+main{max-width:1080px;margin:auto;padding:0 20px 60px}
+section{padding:56px 0 8px}
+.hero{padding-top:72px;text-align:left}
+.eyebrow{color:var(--cyan);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;font-weight:700}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;margin:10px 0}
+h1 .accent{color:var(--cyan)}
+h2{font-size:1.7rem;margin-bottom:18px;border-left:4px solid var(--cyan);padding-left:12px}
+h3{font-size:1.12rem;margin-bottom:8px}
+p.lead{color:var(--muted);max-width:720px;font-size:1.08rem}
+.btn{display:inline-block;margin:22px 10px 0 0;padding:11px 22px;border-radius:8px;background:var(--cyan);color:#04263b;font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--cyan);border:1px solid var(--cyan)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px}
+.card p{color:var(--muted);font-size:.97rem}
+.card a{color:var(--cyan);text-decoration:none;font-weight:600}
+.tag{display:inline-block;background:#123c63;color:#a5f3fc;border-radius:999px;padding:2px 11px;font-size:.78rem;margin:0 5px 7px 0}
+.award{color:var(--gold);font-weight:700}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--border)}
+th{color:var(--cyan)}
+ul.tight{margin-left:20px;color:var(--muted)}
+footer{border-top:1px solid var(--border);text-align:center;color:var(--muted);padding:26px 20px;font-size:.92rem}
+@media(max-width:640px){nav{justify-content:center;text-align:center}section{padding-top:42px}}
